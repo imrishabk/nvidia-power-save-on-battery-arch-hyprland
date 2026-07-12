@@ -1,0 +1,2 @@
+SUBSYSTEM=="power_supply", ATTR{online}=="0", RUN+="/usr/bin/systemd-run --no-block --unit=nvidia-remove /home/nullrish/.config/nvidia/nvidia-remove.sh"
+SUBSYSTEM=="power_supply", ATTR{online}=="1", RUN+="/usr/bin/systemd-run --no-block --unit=nvidia-rescan /home/nullrish/.config/nvidia/nvidia-rescan.sh"
