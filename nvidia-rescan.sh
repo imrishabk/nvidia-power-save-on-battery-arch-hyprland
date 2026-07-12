@@ -4,4 +4,4 @@ sleep 1
 modprobe nvidia
 modprobe nvidia_modeset
 modprobe nvidia_uvm
-modprobe nvidia_drm
+#modprobe nvidia_drm
